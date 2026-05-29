@@ -1,0 +1,31 @@
+# Model weights (too large for GitHub)
+*.keras
+*.h5
+*.weights.h5
+
+# Keras Tuner search results
+tuner_*/
+tuner_cnn/
+tuner_vgg/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large dataset files
+*.npz
+*.npy
+
+# Logs
+*.log
+run_output.log
+run_error.log

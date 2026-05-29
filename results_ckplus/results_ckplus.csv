@@ -1,0 +1,5 @@
+,Custom CNN,VGG19 Fine-tuned,CNN+VGG19 Fusion (Proposed)
+Accuracy,96.57%,56.57%,96.00%
+Precision,97.02%,56.61%,96.32%
+Recall,96.57%,56.57%,96.00%
+F1 Score,96.65%,55.15%,96.04%
